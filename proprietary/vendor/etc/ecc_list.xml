@@ -330,6 +330,7 @@
     <!-- Add for Taiwan T star operator (466 89) -->
     <EccEntry Ecc="110" Category="0" Condition="2" Plmn="466 89"/>
     <EccEntry Ecc="119" Category="0" Condition="2" Plmn="466 89"/>
+    <EccEntry Ecc="118" Category="0" Condition="2" Plmn="466 89"/>
 
     <!-- Add for Taiwan CHT operator (466 92) -->
     <EccEntry Ecc="110" Category="0" Condition="2" Plmn="466 92"/>
